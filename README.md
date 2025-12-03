@@ -1,4 +1,8 @@
-# UPI Transactions CDC Feed Project
+# Databricks UPI Transactions CDC Feed Project
+
+**End to End Project Documentation:**  https://deepwiki.com/ViinayKumaarMamidi/Databricks_Realtime_UPI_Transactions_CDC_Project
+
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/ViinayKumaarMamidi/Databricks_Realtime_UPI_Transactions_CDC_Project)
 
 ## 🚀 Overview
 
